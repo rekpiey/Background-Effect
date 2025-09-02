@@ -1,0 +1,30 @@
+.no1{
+    background-color: aquamarine;
+}
+.no2{
+    height: 200px;
+    background: linear-gradient(rgb(153, 0, 255), orange, red, pink)
+}
+.no3{
+    height: 200px;
+    background: radial-gradient(yellow, orange,red,pink);
+}
+.no4{
+    height: 250px;
+    background-image: url(Cello.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.no5{
+    height: 100px;
+    background-color: black;
+    animation: colorchange;
+    animation-duration: 10s;
+}
+@keyframes  colorchange{
+    0%{background-color: blueviolet;}
+    25%{background-color: blue;}
+    40%{background-color: cyan;}
+    70%{background-color: chartreuse;}
+    100%{background-color: forestgreen;}
+}
